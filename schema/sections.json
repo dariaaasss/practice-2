@@ -1,0 +1,78 @@
+{
+  "class": "GuideSection",
+  "properties": [
+    {
+      "name": "document_id",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "document_version",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "section_no",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "title",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "word",
+      "indexSearchable": false,
+      "indexFilterable": false
+    },
+    {
+      "name": "text",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "word",
+      "indexSearchable": false,
+      "indexFilterable": false
+    },
+    {
+      "name": "source_url",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": false
+    },
+    {
+      "name": "page_from",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "page_to",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "access_groups",
+      "dataType": [
+        "text[]"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": true
+    }
+  ]
+}

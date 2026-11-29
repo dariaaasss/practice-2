@@ -1,0 +1,91 @@
+{
+  "class": "GuideFragment",
+  "vectorConfig": {
+    "content": {
+      "vectorizer": {
+        "none": {}
+      },
+      "vectorIndexType": "hnsw",
+      "vectorIndexConfig": {
+        "distance": "cosine",
+        "maxConnections": 16,
+        "efConstruction": 128
+      }
+    }
+  },
+  "invertedIndexConfig": {
+    "stopwords": {
+      "preset": "none"
+    }
+  },
+  "properties": [
+    {
+      "name": "document_id",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "document_version",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "section_id",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "fragment_no",
+      "dataType": [
+        "int"
+      ],
+      "indexFilterable": true
+    },
+    {
+      "name": "section_title",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "word",
+      "indexSearchable": true,
+      "indexFilterable": false
+    },
+    {
+      "name": "text",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "word",
+      "indexSearchable": true,
+      "indexFilterable": false
+    },
+    {
+      "name": "access_groups",
+      "dataType": [
+        "text[]"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": true
+    },
+    {
+      "name": "embedding_model",
+      "dataType": [
+        "text"
+      ],
+      "tokenization": "field",
+      "indexSearchable": false,
+      "indexFilterable": false
+    }
+  ]
+}
